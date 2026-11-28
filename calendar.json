@@ -31,12 +31,6 @@
       "isAllDay": false
     },
     {
-      "title": "Meeting Salt Elite",
-      "start": "2026-12-09T21:00:00.0000000Z",
-      "end": "2026-12-09T22:00:00.0000000Z",
-      "isAllDay": false
-    },
-    {
       "title": "Christmas Potluck",
       "start": "2026-12-18T00:00:00.0000000Z",
       "end": "2026-12-19T00:00:00.0000000Z",
@@ -59,7 +53,13 @@
       "start": "2026-12-25T00:00:00.0000000Z",
       "end": "2026-12-26T00:00:00.0000000Z",
       "isAllDay": true
+    },
+    {
+      "title": "DM-Vacation Day",
+      "start": "2026-12-28T13:00:00.0000000Z",
+      "end": "2026-12-31T13:10:00.0000000Z",
+      "isAllDay": false
     }
   ],
-  "updatedAt": "2026-11-28T12:00:13.839736+00:00"
+  "updatedAt": "2026-11-28T13:00:17.085415+00:00"
 }
