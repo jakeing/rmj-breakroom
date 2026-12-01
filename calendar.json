@@ -13,6 +13,12 @@
       "isAllDay": false
     },
     {
+      "title": "DM-Meeting with Hagler Process to discuss panel",
+      "start": "2026-12-03T18:30:00.0000000Z",
+      "end": "2026-12-03T19:30:00.0000000Z",
+      "isAllDay": false
+    },
+    {
       "title": "Kyle PTO",
       "start": "2026-12-07T00:00:00.0000000Z",
       "end": "2026-12-09T00:00:00.0000000Z",
@@ -53,13 +59,7 @@
       "start": "2026-12-28T13:00:00.0000000Z",
       "end": "2026-12-31T13:10:00.0000000Z",
       "isAllDay": false
-    },
-    {
-      "title": "TB Out - Wedding Travel",
-      "start": "2026-12-30T00:00:00.0000000Z",
-      "end": "2027-01-02T00:00:00.0000000Z",
-      "isAllDay": true
     }
   ],
-  "updatedAt": "2026-12-01T15:00:16.527962+00:00"
+  "updatedAt": "2026-12-01T16:00:17.244339+00:00"
 }
