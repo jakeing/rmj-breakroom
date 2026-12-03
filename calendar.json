@@ -1,12 +1,6 @@
 {
   "events": [
     {
-      "title": "DM-Meeting with Hagler Process to discuss panel",
-      "start": "2026-12-03T18:30:00.0000000Z",
-      "end": "2026-12-03T19:30:00.0000000Z",
-      "isAllDay": false
-    },
-    {
       "title": "Kyle PTO",
       "start": "2026-12-07T00:00:00.0000000Z",
       "end": "2026-12-09T00:00:00.0000000Z",
@@ -16,6 +10,12 @@
       "title": "DM- Vituvian Health Heart Doctor",
       "start": "2026-12-07T15:20:00.0000000Z",
       "end": "2026-12-07T15:50:00.0000000Z",
+      "isAllDay": false
+    },
+    {
+      "title": "Meeting Salt Elite",
+      "start": "2026-12-09T21:00:00.0000000Z",
+      "end": "2026-12-09T22:00:00.0000000Z",
       "isAllDay": false
     },
     {
@@ -61,5 +61,5 @@
       "isAllDay": true
     }
   ],
-  "updatedAt": "2026-12-03T19:00:14.489198+00:00"
+  "updatedAt": "2026-12-03T20:00:17.825694+00:00"
 }
