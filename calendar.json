@@ -50,9 +50,9 @@
     },
     {
       "title": "DM-Vacation Day",
-      "start": "2026-12-28T13:00:00.0000000Z",
-      "end": "2026-12-31T13:10:00.0000000Z",
-      "isAllDay": false
+      "start": "2026-12-28T00:00:00.0000000Z",
+      "end": "2027-01-01T00:00:00.0000000Z",
+      "isAllDay": true
     },
     {
       "title": "TB Out - Wedding Travel",
@@ -61,5 +61,5 @@
       "isAllDay": true
     }
   ],
-  "updatedAt": "2026-12-03T13:00:18.216538+00:00"
+  "updatedAt": "2026-12-03T14:00:21.606979+00:00"
 }
