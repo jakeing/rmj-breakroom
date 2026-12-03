@@ -1,12 +1,6 @@
 {
   "events": [
     {
-      "title": "DM-Rachel Maul with Paragon Printing",
-      "start": "2026-12-03T14:00:00.0000000Z",
-      "end": "2026-12-03T14:30:00.0000000Z",
-      "isAllDay": false
-    },
-    {
       "title": "DM-Meeting with Hagler Process to discuss panel",
       "start": "2026-12-03T18:30:00.0000000Z",
       "end": "2026-12-03T19:30:00.0000000Z",
@@ -59,7 +53,13 @@
       "start": "2026-12-30T00:00:00.0000000Z",
       "end": "2027-01-02T00:00:00.0000000Z",
       "isAllDay": true
+    },
+    {
+      "title": "Holiday-New Year's Day",
+      "start": "2027-01-01T00:00:00.0000000Z",
+      "end": "2027-01-02T00:00:00.0000000Z",
+      "isAllDay": true
     }
   ],
-  "updatedAt": "2026-12-03T14:00:21.606979+00:00"
+  "updatedAt": "2026-12-03T15:00:15.817388+00:00"
 }
