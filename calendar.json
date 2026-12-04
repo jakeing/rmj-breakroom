@@ -13,9 +13,9 @@
       "isAllDay": false
     },
     {
-      "title": "Meeting Salt Elite",
-      "start": "2026-12-09T21:00:00.0000000Z",
-      "end": "2026-12-09T22:00:00.0000000Z",
+      "title": "Panel Discussion for TruWeather",
+      "start": "2026-12-11T18:00:00.0000000Z",
+      "end": "2026-12-11T18:30:00.0000000Z",
       "isAllDay": false
     },
     {
@@ -61,5 +61,5 @@
       "isAllDay": true
     }
   ],
-  "updatedAt": "2026-12-04T19:00:15.582241+00:00"
+  "updatedAt": "2026-12-04T20:00:15.988692+00:00"
 }
