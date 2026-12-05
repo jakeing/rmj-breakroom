@@ -1,21 +1,39 @@
 {
   "events": [
     {
-      "title": "Review F&P proposal",
-      "start": "2026-12-07T00:00:00.0000000Z",
-      "end": "2026-12-08T00:00:00.0000000Z",
-      "isAllDay": true
-    },
-    {
       "title": "Kyle PTO",
       "start": "2026-12-07T00:00:00.0000000Z",
       "end": "2026-12-09T00:00:00.0000000Z",
       "isAllDay": true
     },
     {
+      "title": "Review F&P proposal",
+      "start": "2026-12-07T12:55:00.0000000Z",
+      "end": "2026-12-07T13:55:00.0000000Z",
+      "isAllDay": false
+    },
+    {
+      "title": "23rd Street Project Status Meeting",
+      "start": "2026-12-07T15:00:00.0000000Z",
+      "end": "2026-12-07T15:30:00.0000000Z",
+      "isAllDay": false
+    },
+    {
       "title": "DM- Vituvian Health Heart Doctor",
       "start": "2026-12-07T15:20:00.0000000Z",
       "end": "2026-12-07T15:50:00.0000000Z",
+      "isAllDay": false
+    },
+    {
+      "title": "Team AI Tools and Bot Plan",
+      "start": "2026-12-07T18:00:00.0000000Z",
+      "end": "2026-12-07T18:30:00.0000000Z",
+      "isAllDay": false
+    },
+    {
+      "title": "E2I2 / West Chick",
+      "start": "2026-12-07T19:00:00.0000000Z",
+      "end": "2026-12-07T19:30:00.0000000Z",
       "isAllDay": false
     },
     {
@@ -41,25 +59,7 @@
       "start": "2026-12-24T00:00:00.0000000Z",
       "end": "2026-12-25T00:00:00.0000000Z",
       "isAllDay": true
-    },
-    {
-      "title": "Holiday-Christmas",
-      "start": "2026-12-25T00:00:00.0000000Z",
-      "end": "2026-12-26T00:00:00.0000000Z",
-      "isAllDay": true
-    },
-    {
-      "title": "DM-Vacation Day",
-      "start": "2026-12-28T00:00:00.0000000Z",
-      "end": "2027-01-01T00:00:00.0000000Z",
-      "isAllDay": true
-    },
-    {
-      "title": "TB Out - Wedding Travel",
-      "start": "2026-12-30T00:00:00.0000000Z",
-      "end": "2027-01-02T00:00:00.0000000Z",
-      "isAllDay": true
     }
   ],
-  "updatedAt": "2026-12-05T19:00:13.076847+00:00"
+  "updatedAt": "2026-12-05T20:00:17.405237+00:00"
 }
