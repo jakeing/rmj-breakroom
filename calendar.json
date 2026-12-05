@@ -43,6 +43,12 @@
       "isAllDay": false
     },
     {
+      "title": "Primary Clarifiers Proposal Discussion",
+      "start": "2026-12-07T19:45:00.0000000Z",
+      "end": "2026-12-07T20:15:00.0000000Z",
+      "isAllDay": false
+    },
+    {
       "title": "Panel Discussion for TruWeather",
       "start": "2026-12-11T18:00:00.0000000Z",
       "end": "2026-12-11T18:30:00.0000000Z",
@@ -53,13 +59,7 @@
       "start": "2026-12-18T00:00:00.0000000Z",
       "end": "2026-12-19T00:00:00.0000000Z",
       "isAllDay": true
-    },
-    {
-      "title": "DM- Vacation Day",
-      "start": "2026-12-23T13:00:00.0000000Z",
-      "end": "2026-12-23T13:10:00.0000000Z",
-      "isAllDay": false
     }
   ],
-  "updatedAt": "2026-12-05T22:00:16.460260+00:00"
+  "updatedAt": "2026-12-05T23:00:13.334286+00:00"
 }
