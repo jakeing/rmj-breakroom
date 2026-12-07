@@ -7,12 +7,6 @@
       "isAllDay": true
     },
     {
-      "title": "E2I2 / West Chick",
-      "start": "2026-12-07T19:00:00.0000000Z",
-      "end": "2026-12-07T19:30:00.0000000Z",
-      "isAllDay": false
-    },
-    {
       "title": "Primary Clarifiers Proposal Discussion",
       "start": "2026-12-07T19:45:00.0000000Z",
       "end": "2026-12-07T20:15:00.0000000Z",
@@ -59,7 +53,13 @@
       "start": "2026-12-30T00:00:00.0000000Z",
       "end": "2027-01-02T00:00:00.0000000Z",
       "isAllDay": true
+    },
+    {
+      "title": "Holiday-New Year's Day",
+      "start": "2027-01-01T00:00:00.0000000Z",
+      "end": "2027-01-02T00:00:00.0000000Z",
+      "isAllDay": true
     }
   ],
-  "updatedAt": "2026-12-07T19:00:14.515523+00:00"
+  "updatedAt": "2026-12-07T20:00:13.722051+00:00"
 }
