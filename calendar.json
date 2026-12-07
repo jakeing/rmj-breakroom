@@ -7,18 +7,6 @@
       "isAllDay": true
     },
     {
-      "title": "23rd Street Project Status Meeting",
-      "start": "2026-12-07T15:00:00.0000000Z",
-      "end": "2026-12-07T15:30:00.0000000Z",
-      "isAllDay": false
-    },
-    {
-      "title": "DM- Vituvian Health Heart Doctor",
-      "start": "2026-12-07T15:20:00.0000000Z",
-      "end": "2026-12-07T15:50:00.0000000Z",
-      "isAllDay": false
-    },
-    {
       "title": "Team AI Tools and Bot Plan",
       "start": "2026-12-07T18:00:00.0000000Z",
       "end": "2026-12-07T18:30:00.0000000Z",
@@ -59,7 +47,19 @@
       "start": "2026-12-23T13:00:00.0000000Z",
       "end": "2026-12-23T13:10:00.0000000Z",
       "isAllDay": false
+    },
+    {
+      "title": "Holiday-Christmas Eve",
+      "start": "2026-12-24T00:00:00.0000000Z",
+      "end": "2026-12-25T00:00:00.0000000Z",
+      "isAllDay": true
+    },
+    {
+      "title": "Holiday-Christmas",
+      "start": "2026-12-25T00:00:00.0000000Z",
+      "end": "2026-12-26T00:00:00.0000000Z",
+      "isAllDay": true
     }
   ],
-  "updatedAt": "2026-12-07T15:00:17.575186+00:00"
+  "updatedAt": "2026-12-07T16:00:16.972785+00:00"
 }
