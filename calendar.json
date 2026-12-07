@@ -7,18 +7,6 @@
       "isAllDay": true
     },
     {
-      "title": "Team AI Tools and Bot Plan",
-      "start": "2026-12-07T18:00:00.0000000Z",
-      "end": "2026-12-07T18:30:00.0000000Z",
-      "isAllDay": false
-    },
-    {
-      "title": "TruWeather Panel Discussion Prep",
-      "start": "2026-12-07T18:30:00.0000000Z",
-      "end": "2026-12-07T19:00:00.0000000Z",
-      "isAllDay": false
-    },
-    {
       "title": "E2I2 / West Chick",
       "start": "2026-12-07T19:00:00.0000000Z",
       "end": "2026-12-07T19:30:00.0000000Z",
@@ -59,7 +47,19 @@
       "start": "2026-12-25T00:00:00.0000000Z",
       "end": "2026-12-26T00:00:00.0000000Z",
       "isAllDay": true
+    },
+    {
+      "title": "DM-Vacation Day",
+      "start": "2026-12-28T00:00:00.0000000Z",
+      "end": "2027-01-01T00:00:00.0000000Z",
+      "isAllDay": true
+    },
+    {
+      "title": "TB Out - Wedding Travel",
+      "start": "2026-12-30T00:00:00.0000000Z",
+      "end": "2027-01-02T00:00:00.0000000Z",
+      "isAllDay": true
     }
   ],
-  "updatedAt": "2026-12-07T18:00:23.823828+00:00"
+  "updatedAt": "2026-12-07T19:00:14.515523+00:00"
 }
