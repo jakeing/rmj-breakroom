@@ -1,15 +1,15 @@
 {
   "events": [
     {
-      "title": "Optimize U phone call",
-      "start": "2026-12-15T14:15:00.0000000Z",
-      "end": "2026-12-15T15:15:00.0000000Z",
+      "title": "Clarify North Recycle affidavit with Jeremy",
+      "start": "2026-12-14T13:00:00.0000000Z",
+      "end": "2026-12-14T13:15:00.0000000Z",
       "isAllDay": false
     },
     {
-      "title": "Meeting Salt Elite",
-      "start": "2026-12-16T21:00:00.0000000Z",
-      "end": "2026-12-16T22:00:00.0000000Z",
+      "title": "Optimize U phone call",
+      "start": "2026-12-15T14:15:00.0000000Z",
+      "end": "2026-12-15T15:15:00.0000000Z",
       "isAllDay": false
     },
     {
@@ -61,5 +61,5 @@
       "isAllDay": false
     }
   ],
-  "updatedAt": "2026-12-11T20:00:16.060214+00:00"
+  "updatedAt": "2026-12-11T21:00:14.411015+00:00"
 }
