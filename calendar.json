@@ -1,15 +1,15 @@
 {
   "events": [
     {
-      "title": "Panel Discussion for TruWeather",
-      "start": "2026-12-11T18:00:00.0000000Z",
-      "end": "2026-12-11T18:30:00.0000000Z",
-      "isAllDay": false
-    },
-    {
       "title": "Optimize U phone call",
       "start": "2026-12-15T14:15:00.0000000Z",
       "end": "2026-12-15T15:15:00.0000000Z",
+      "isAllDay": false
+    },
+    {
+      "title": "Meeting Salt Elite",
+      "start": "2026-12-16T21:00:00.0000000Z",
+      "end": "2026-12-16T22:00:00.0000000Z",
       "isAllDay": false
     },
     {
@@ -61,5 +61,5 @@
       "isAllDay": false
     }
   ],
-  "updatedAt": "2026-12-11T18:00:14.513031+00:00"
+  "updatedAt": "2026-12-11T19:00:14.032183+00:00"
 }
