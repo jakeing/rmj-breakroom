@@ -1,12 +1,6 @@
 {
   "events": [
     {
-      "title": "Clarify North Recycle affidavit with Jeremy",
-      "start": "2026-12-14T13:00:00.0000000Z",
-      "end": "2026-12-14T13:15:00.0000000Z",
-      "isAllDay": false
-    },
-    {
       "title": "Optimize U phone call",
       "start": "2026-12-15T14:15:00.0000000Z",
       "end": "2026-12-15T15:15:00.0000000Z",
@@ -59,7 +53,13 @@
       "start": "2027-01-06T16:00:00.0000000Z",
       "end": "2027-01-06T19:00:00.0000000Z",
       "isAllDay": false
+    },
+    {
+      "title": "Noel Lawson",
+      "start": "2027-01-11T18:00:00.0000000Z",
+      "end": "2027-01-11T19:00:00.0000000Z",
+      "isAllDay": false
     }
   ],
-  "updatedAt": "2026-12-14T13:00:13.820425+00:00"
+  "updatedAt": "2026-12-14T14:00:26.257946+00:00"
 }
