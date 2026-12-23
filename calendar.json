@@ -1,12 +1,6 @@
 {
   "events": [
     {
-      "title": "DM- Vacation Day",
-      "start": "2026-12-23T13:00:00.0000000Z",
-      "end": "2026-12-23T13:10:00.0000000Z",
-      "isAllDay": false
-    },
-    {
       "title": "Meeting Salt Elite",
       "start": "2026-12-23T21:00:00.0000000Z",
       "end": "2026-12-23T22:00:00.0000000Z",
@@ -55,11 +49,17 @@
       "isAllDay": false
     },
     {
+      "title": "Meeting Salt Elite",
+      "start": "2027-01-06T21:00:00.0000000Z",
+      "end": "2027-01-06T22:00:00.0000000Z",
+      "isAllDay": false
+    },
+    {
       "title": "Noel Lawson",
       "start": "2027-01-11T18:00:00.0000000Z",
       "end": "2027-01-11T19:00:00.0000000Z",
       "isAllDay": false
     }
   ],
-  "updatedAt": "2026-12-23T13:00:34.740857+00:00"
+  "updatedAt": "2026-12-23T14:00:22.486340+00:00"
 }
