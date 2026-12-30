@@ -13,12 +13,6 @@
       "isAllDay": true
     },
     {
-      "title": "Meeting Salt Elite",
-      "start": "2026-12-30T21:00:00.0000000Z",
-      "end": "2026-12-30T22:00:00.0000000Z",
-      "isAllDay": false
-    },
-    {
       "title": "Holiday-New Year's Day",
       "start": "2027-01-01T00:00:00.0000000Z",
       "end": "2027-01-02T00:00:00.0000000Z",
@@ -55,11 +49,17 @@
       "isAllDay": false
     },
     {
+      "title": "Meeting Salt Elite",
+      "start": "2027-01-27T21:00:00.0000000Z",
+      "end": "2027-01-27T22:00:00.0000000Z",
+      "isAllDay": false
+    },
+    {
       "title": "Sam PTO",
       "start": "2027-01-28T00:00:00.0000000Z",
       "end": "2027-01-30T00:00:00.0000000Z",
       "isAllDay": true
     }
   ],
-  "updatedAt": "2026-12-30T21:00:20.106703+00:00"
+  "updatedAt": "2026-12-30T22:00:20.085291+00:00"
 }
